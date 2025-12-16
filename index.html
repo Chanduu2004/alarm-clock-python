@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Alarm Clock</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="background"></div>
+
+<div class="card">
+    <h1>⏰ Alarm Clock</h1>
+
+    <div class="live-time" id="liveTime">00:00:00</div>
+
+    <label>Hour (0–23)</label>
+    <input type="number" id="hour" min="0" max="23" placeholder="Enter hour">
+
+    <label>Minute (0–59)</label>
+    <input type="number" id="minute" min="0" max="59" placeholder="Enter minute">
+
+    <button onclick="setAlarm()">Set Alarm</button>
+
+    <p id="status" class="status"></p>
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

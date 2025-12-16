@@ -1,0 +1,105 @@
+* {
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    background: #0f0f0f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+/* Animated background glow */
+.background {
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(circle at top, #00adb5, transparent 60%);
+    opacity: 0.15;
+    animation: glow 6s infinite alternate;
+}
+
+@keyframes glow {
+    from { opacity: 0.1; }
+    to { opacity: 0.25; }
+}
+
+/* Card */
+.card {
+    position: relative;
+    width: 320px;
+    padding: 30px;
+    background: rgba(30, 30, 30, 0.85);
+    backdrop-filter: blur(10px);
+    border-radius: 18px;
+    box-shadow: 0 0 30px rgba(0, 173, 181, 0.2);
+    text-align: center;
+    z-index: 1;
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+/* Live time */
+.live-time {
+    font-size: 26px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    color: #00fff5;
+}
+
+/* Inputs */
+label {
+    display: block;
+    margin-top: 15px;
+    font-size: 13px;
+    color: #cccccc;
+}
+
+input {
+    width: 100%;
+    margin-top: 5px;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    font-size: 15px;
+}
+
+input:focus {
+    outline: none;
+    box-shadow: 0 0 6px #00adb5;
+}
+
+/* Button */
+button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    background: linear-gradient(135deg, #00adb5, #00fff5);
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.15s, box-shadow 0.15s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 173, 181, 0.5);
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* Status text */
+.status {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #ffcc00;
+}
